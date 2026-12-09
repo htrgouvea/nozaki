@@ -1,5 +1,5 @@
 requires 'Mojolicious', '9.55';
-requires 'YAML::Tiny',  '1.76';
+requires 'YAML::Tiny', '1.77';
 requires 'Find::Lib',   '1.04';
 requires 'JSON', '4.12';
 requires 'Try::Tiny',   '0.32';
