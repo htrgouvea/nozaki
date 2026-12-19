@@ -3,4 +3,4 @@ requires 'YAML::Tiny', '1.78';
 requires 'Find::Lib',   '1.04';
 requires 'JSON', '4.12';
 requires 'Try::Tiny',   '0.32';
-requires 'Readonly',    '2.05';
+requires 'Readonly', '2.06';
