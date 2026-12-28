@@ -1,4 +1,4 @@
-requires 'Mojolicious', '9.56';
+requires 'Mojolicious', '9.57';
 requires 'YAML::Tiny', '1.78';
 requires 'Find::Lib',   '1.04';
 requires 'JSON', '4.12';
